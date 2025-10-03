@@ -1,40 +1,64 @@
 {
-    "products": [
-        {
-            "id": 1,
-            "name": "Gaming Laptop",
-            "price": 75000,
-            "category": "Electronics",
-            "stock": 12,
-            "rating": 4.5,
-            "image": "https://via.placeholder.com/150"
-        },{
-            "id": 2,
-            "name": "Premium Smartphone",
-            "description": "Latest model with advanced features",
-            "price": 799.99,
-            "category": "Electronics",
-            "stock": 6,
-            "rating": 4.9,
-            "image": "https://via.placeholder.com/151"
-        },{
-            "id": 3,
-            "name": "Wireless Headphones",
-            "price": 199.99,
-            "category": "Accessories",
-            "stock": 3,
-            "rating": 4.3,
-            "image": "https://via.placeholder.com/152"
-        },{
-            "id": 4,
-            "name": "Smartwatch",
-            "price": 299.99,
-            "category": "Wearables",
-            "stock": 15,
-            "rating": 4.6,
-            "image": "https://via.placeholder.com/153"
-    
-        }
-    ],
-    "users": []
+  "products": [
+    {
+      "id": "1",
+      "name": "Gaming Laptop",
+      "price": 75000,
+      "category": "Electronics",
+      "stock": 12,
+      "rating": 4.5,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "2",
+      "name": "Premium Smartphone",
+      "description": "Latest model with advanced features",
+      "price": 799.99,
+      "category": "Electronics",
+      "stock": 6,
+      "rating": 4.9,
+      "image": "https://via.placeholder.com/151"
+    },
+    {
+      "id": "3",
+      "name": "Wireless Headphones",
+      "price": 199.99,
+      "category": "Accessories",
+      "stock": 3,
+      "rating": 4.3,
+      "image": "https://via.placeholder.com/152"
+    },
+    {
+      "id": "4",
+      "name": "Smartwatch",
+      "price": 299.99,
+      "category": "Wearables",
+      "stock": 15,
+      "rating": 4.6,
+      "image": "https://via.placeholder.com/153"
+    },
+    {
+      "id": "7ffc",
+      "query": "\n    query IntrospectionQuery {\n      __schema {\n        \n        queryType { name }\n        mutationType { name }\n        subscriptionType { name }\n        types {\n          ...FullType\n        }\n        directives {\n          name\n          description\n          \n          locations\n          args {\n            ...InputValue\n          }\n        }\n      }\n    }\n\n    fragment FullType on __Type {\n      kind\n      name\n      description\n      \n      fields(includeDeprecated: true) {\n        name\n        description\n        args {\n          ...InputValue\n        }\n        type {\n          ...TypeRef\n        }\n        isDeprecated\n        deprecationReason\n      }\n      inputFields {\n        ...InputValue\n      }\n      interfaces {\n        ...TypeRef\n      }\n      enumValues(includeDeprecated: true) {\n        name\n        description\n        isDeprecated\n        deprecationReason\n      }\n      possibleTypes {\n        ...TypeRef\n      }\n    }\n\n    fragment InputValue on __InputValue {\n      name\n      description\n      type { ...TypeRef }\n      defaultValue\n      \n      \n    }\n\n    fragment TypeRef on __Type {\n      kind\n      name\n      ofType {\n        kind\n        name\n        ofType {\n          kind\n          name\n          ofType {\n            kind\n            name\n            ofType {\n              kind\n              name\n              ofType {\n                kind\n                name\n                ofType {\n                  kind\n                  name\n                  ofType {\n                    kind\n                    name\n                  }\n                }\n              }\n            }\n          }\n        }\n      }\n    }\n  "
+    },
+    {
+      "id": "76a2"
+    },
+    {
+      "id": "d141"
+    },
+    {
+      "id": "47e2"
+    },
+    {
+      "id": "7fa2"
+    },
+    {
+      "id": "0aa3"
+    },
+    {
+      "id": "8b3f"
+    }
+  ],
+  "users": []
 }
